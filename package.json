@@ -1,0 +1,99 @@
+{
+  "name": "@stdlib/utils-json-patch-base-shallow-copy",
+  "version": "0.0.0",
+  "description": "Return a shallow copy of a JSON document.",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "The Stdlib Authors",
+    "url": "https://github.com/stdlib-js/stdlib/graphs/contributors"
+  },
+  "contributors": [
+    {
+      "name": "The Stdlib Authors",
+      "url": "https://github.com/stdlib-js/stdlib/graphs/contributors"
+    }
+  ],
+  "main": "./lib",
+  "directories": {
+    "benchmark": "./benchmark",
+    "doc": "./docs",
+    "example": "./examples",
+    "lib": "./lib",
+    "test": "./test"
+  },
+  "types": "./docs/types",
+  "scripts": {
+    "test": "make test",
+    "test-cov": "make test-cov",
+    "examples": "make examples",
+    "benchmark": "make benchmark"
+  },
+  "homepage": "https://stdlib.io",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/stdlib-js/utils-json-patch-base-shallow-copy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stdlib-js/stdlib/issues"
+  },
+  "dependencies": {
+    "@stdlib/array-base-copy": "^0.2.3",
+    "@stdlib/assert-has-own-property": "^0.2.3",
+    "@stdlib/assert-is-array": "^0.2.3",
+    "@stdlib/object-assign": "^0.2.3",
+    "@stdlib/utils-define-property": "^0.2.5"
+  },
+  "devDependencies": {
+    "@stdlib/assert-is-plain-object": "^0.2.3",
+    "@stdlib/string-format": "^0.2.3",
+    "@stdlib/utils-get-prototype-of": "^0.2.3",
+    "@stdlib/utils-keys": "^0.2.3",
+    "@stdlib/utils-parse-json": "^0.2.3",
+    "@stdlib/utils-property-descriptor": "^0.2.3",
+    "tape": "git+https://github.com/kgryte/tape.git#fix/globby",
+    "istanbul": "^0.4.1",
+    "tap-min": "git+https://github.com/Planeshifter/tap-min.git",
+    "@stdlib/bench-harness": "^0.2.3"
+  },
+  "engines": {
+    "node": ">=0.10.0",
+    "npm": ">2.7.0"
+  },
+  "os": [
+    "aix",
+    "darwin",
+    "freebsd",
+    "linux",
+    "macos",
+    "openbsd",
+    "sunos",
+    "win32",
+    "windows"
+  ],
+  "keywords": [
+    "stdlib",
+    "stdutils",
+    "stdutil",
+    "utilities",
+    "utility",
+    "utils",
+    "util",
+    "json",
+    "patch",
+    "json-patch",
+    "rfc6902",
+    "copy",
+    "shallow",
+    "shallow-copy",
+    "clone",
+    "object",
+    "array",
+    "frozen",
+    "immutable",
+    "structural-sharing"
+  ],
+  "funding": {
+    "type": "opencollective",
+    "url": "https://opencollective.com/stdlib"
+  }
+}
